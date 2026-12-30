@@ -36,7 +36,7 @@ jobs:
           git config user.email "queue-refresh@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "Refresh $(date -u +%F)"
-          git push
+          git push || (git pull --rebase -X theirs && git push)   # if someone else changed the repository meanwhile, put this refresh on top and try once more
       - name: Fail the run if any operator's list was rejected (GitHub then emails the owner)
         if: steps.run.outcome == 'failure'
         run: |
