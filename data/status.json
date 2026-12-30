@@ -1,0 +1,37 @@
+{
+ "run_utc": "2026-12-30T18:42Z",
+ "sources": {
+  "PacifiCorp OASIS": {
+   "ok": true,
+   "rows": 130,
+   "list_dates": [
+    "12/11/2026"
+   ]
+  },
+  "Southwest Power Pool": {
+   "ok": true,
+   "rows": 11,
+   "list_dates": [
+    "12/30/2026"
+   ]
+  },
+  "Black Hills Power OASIS": {
+   "ok": true,
+   "rows": 18,
+   "list_dates": [
+    "2026-10-07",
+    "2026-10-09",
+    "2026-12-02"
+   ]
+  },
+  "Cheyenne Light OASIS": {
+   "ok": true,
+   "rows": 57,
+   "list_dates": [
+    "2025-08-22",
+    "2026-12-01",
+    "2026-12-29"
+   ]
+  }
+ }
+}
