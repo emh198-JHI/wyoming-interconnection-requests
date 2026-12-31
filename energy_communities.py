@@ -32,7 +32,7 @@ def get(url):
 
 def newest_file(html):
     found = {}
-    for href, n in re.findall(r'href="([^"]*EC_CC_V(\d+)\.xlsx)"', html, flags=re.I):
+    for href, n in re.findall(r"""href\s*=\s*["']?([^"'\s>]*EC_CC_V(\d+)\.xlsx)""", html, flags=re.I):
         found[int(n)] = href
     if not found:
         raise RuntimeError("No EC_CC_V<number>.xlsx link on Treasury's page. "
