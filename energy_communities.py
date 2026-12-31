@@ -132,7 +132,10 @@ def main():
         if a.file:
             name, data = os.path.basename(a.file), open(a.file, "rb").read()
         else:
-            version, url = newest_file(get(PAGE).decode("utf-8", "replace"))
+            html = get(PAGE).decode("utf-8", "replace")
+            t = re.search(r"<title>(.*?)</title>", html, flags=re.S)
+            status["page_read"] = {"characters": len(html), "title": (t.group(1).strip()[:80] if t else "")}
+            version, url = newest_file(html)
             name, data = os.path.basename(url), get(url)
             status["treasury_file"] = url
         sheet, headers, rows = read_rows(data)
