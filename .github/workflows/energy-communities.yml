@@ -1,0 +1,36 @@
+name: Refresh Wyoming energy community tracts
+
+on:
+  schedule:
+    - cron: "0 12 1 * *"    # the 1st of every month, 5 AM Mountain (12:00 UTC)
+  workflow_dispatch:         # "Run workflow" button for a manual refresh
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the Excel reader
+        run: pip install openpyxl
+      - name: Read Treasury's newest coal closure tract list
+        id: run
+        run: python energy_communities.py --out data/energy_communities
+        continue-on-error: true
+      - name: Save the table and status
+        run: |
+          git config user.name "energy-community-refresh"
+          git config user.email "energy-community-refresh@users.noreply.github.com"
+          git add data/energy_communities
+          git diff --cached --quiet || git commit -m "Energy community tracts $(date -u +%F)"
+          git push || (git pull --rebase -X theirs && git push)
+      - name: Fail the run if the list was rejected (GitHub then emails the owner)
+        if: steps.run.outcome == 'failure'
+        run: |
+          cat data/energy_communities/status.json
+          exit 1
