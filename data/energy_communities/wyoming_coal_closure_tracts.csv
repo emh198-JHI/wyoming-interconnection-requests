@@ -1,0 +1,69 @@
+state,county,tract_fips,tract_type,eligible_date,source_file,read_on
+Wyoming,Albany County,56001963900,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Big Horn Count,56003962600,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Big Horn Count,56003962700,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Big Horn Count,56003962800,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Campbell Count,56005000101,"Mine closure, Directly adjoining","Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Campbell Count,56005000102,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Campbell Count,56005000103,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Campbell Count,56005000200,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Campbell Count,56005000300,"Generating unit retirement, Directly adjoining","Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Campbell Count,56005000400,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Campbell Count,56005000500,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Campbell Count,56005000600,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Campbell Count,56005000701,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Campbell Count,56005000702,"Mine closure, Directly adjoining","Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Carbon County,56007967600,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Carbon County,56007968000,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Carbon County,56007968100,"Mine closure, Directly adjoining","Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Converse Count,56009956400,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Converse Count,56009956500,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Converse Count,56009956600,"Mine closure, Directly adjoining","Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Converse Count,56009956700,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Crook County,56011950200,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Crook County,56011950300,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Fremont County,56013000301,Directly adjoining,"Jun. 7, 2024",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Fremont County,56013000302,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Fremont County,56013000400,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Fremont County,56013940100,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Fremont County,56013940201,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Hot Springs Co,56017967800,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Hot Springs Co,56017967900,Mine closure,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Johnson County,56019955100,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Lincoln County,56023978002,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Lincoln County,56023978200,"Mine closure, Directly adjoining","Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Lincoln County,56023978400,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Natrona County,56025001401,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Natrona County,56025001801,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Natrona County,56025001802,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Niobrara Count,56027957200,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Park County,56029965302,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Platte County,56031959100,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sheridan Count,56033000100,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sheridan Count,56033000200,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sheridan Count,56033000300,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sheridan Count,56033000400,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sheridan Count,56033000501,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sheridan Count,56033000502,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sheridan Count,56033000600,Mine closure,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sublette Count,56035000101,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sublette Count,56035000104,Directly adjoining,"Jun. 7, 2024",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sweetwater Cou,56037970500,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sweetwater Cou,56037970601,Directly adjoining,"Jun. 7, 2024",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sweetwater Cou,56037970700,Directly adjoining,"Jun. 7, 2024",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sweetwater Cou,56037970800,"Mine closure, Directly adjoining","Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sweetwater Cou,56037970902,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sweetwater Cou,56037970903,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sweetwater Cou,56037970904,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sweetwater Cou,56037971000,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sweetwater Cou,56037971100,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sweetwater Cou,56037971200,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Sweetwater Cou,56037971600,"Mine closure, Directly adjoining","Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Uinta County,56041975202,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Uinta County,56041975301,"Mine closure, Directly adjoining","Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Uinta County,56041975302,Directly adjoining,"Jun. 7, 2024",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Uinta County,56041975401,Directly adjoining,"Jun. 7, 2024",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Uinta County,56041975402,Directly adjoining,"Jun. 7, 2024",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Washakie Count,56043000200,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Weston County,56045951100,"Generating unit retirement, Directly adjoining","Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
+Wyoming,Weston County,56045951300,Directly adjoining,"Jan. 1, 2023",EC_CC_V5.xlsx,2026-12-31
