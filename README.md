@@ -62,3 +62,26 @@ a `"problem"` line. Find that line below.
 
     pip install pdfplumber playwright
     python wyoming_requests.py --out data
+
+## Energy community tracts (second job in this repository)
+
+`energy_communities.py` reads the U.S. Treasury's newest coal closure tract list
+(file `EC_CC_V5.xlsx`, later `V6` and so on, found on Treasury's
+["All Treasury-generated energy communities data sets"](https://home.treasury.gov/policy-issues/tax-policy/data-transparency/all-treasury-generated-energy-communities-data-sets) page),
+keeps the Wyoming rows and publishes them at a fixed address:
+
+https://raw.githubusercontent.com/emh198-JHI/wyoming-interconnection-requests/main/data/energy_communities/wyoming_coal_closure_tracts.csv
+
+It runs on the 1st of every month (workflow "Refresh Wyoming energy community tracts")
+and can be started by hand with the "Run workflow" button on the Actions tab.
+`tract_fips` is the 11-digit Census tract number to join on. County names are cut
+short in Treasury's own file ("Big Horn Count"); they are copied as written.
+
+If a run fails, open `data/energy_communities/status.json`. The table is never
+replaced by a bad read; the last good one stays.
+
+| Message | What it means | What to do |
+|---|---|---|
+| No EC_CC_V<number>.xlsx link on Treasury's page | Treasury renamed the file or moved the page | Find the new coal closure tract file on Treasury's site and update `PAGE` or the file name pattern in `energy_communities.py` |
+| Headings changed / Could not find the heading row | Treasury changed the file's columns | Open the file, compare its headings with the `pick(...)` lines in `build()` |
+| tracts from the last good table are gone | The new file has fewer Wyoming tracts than before, which should never happen | Check Treasury's file by hand before trusting it |
