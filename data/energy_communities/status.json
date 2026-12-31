@@ -1,0 +1,6 @@
+{
+  "checked_on": "2026-12-31 17:03 UTC",
+  "ok": false,
+  "message": "RuntimeError: No EC_CC_V<number>.xlsx link on Treasury's page. Treasury may have renamed the file or moved the page.",
+  "kept": "No table yet."
+}
