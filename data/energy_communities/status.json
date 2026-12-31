@@ -1,5 +1,9 @@
 {
-  "checked_on": "2026-12-31 17:03 UTC",
+  "checked_on": "2026-12-31 17:05 UTC",
+  "page_read": {
+    "characters": 111148,
+    "title": "All Treasury-generated energy communities data sets | U.S. Department of the Tre"
+  },
   "ok": false,
   "message": "RuntimeError: No EC_CC_V<number>.xlsx link on Treasury's page. Treasury may have renamed the file or moved the page.",
   "kept": "No table yet."
